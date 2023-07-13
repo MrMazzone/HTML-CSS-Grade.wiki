@@ -3,7 +3,7 @@ To start using the library in your code, be sure to import it
 import htmlcssgrade
 ```
 
-### HTML_Check Class
+# HTML_Check Class
 The first class that can be instantiated is used to check an HTML file with `HTML_Check()`. The constructor has one argument, `filepath` which is the path to the file you want to check.
 Example:
 ```python
@@ -132,7 +132,7 @@ learner_html = htmlcssgrade.HTML_Check("index.html")
 
 
 
-### CSS_Check Class
+# CSS_Check Class
 The second class that can be instantiated is used to check a CSS file with `CSS_Check()`. The constructor has one argument, `filepath` which is the path to the file you want to check.
 Example:
 ```python
