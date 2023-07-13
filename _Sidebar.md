@@ -1,7 +1,7 @@
-Home
-   Example
-   Example with Unit Testing
+[Home](https://github.com/MrMazzone/HTML-CSS-Grade/wiki/HTML%E2%80%90CSS-Grade-Home)
+* Example
+* Example with Unit Testing
 
-Docs
-   HTML_Check Class
-   CSS_Check Class
+[Docs](https://github.com/MrMazzone/HTML-CSS-Grade/wiki/HTML%E2%80%90CSS-Grade-Docs)
+* HTML_Check Class
+* CSS_Check Class
