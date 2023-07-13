@@ -1,4 +1,4 @@
-# Autograder helper Python lib for easy HTML and CSS checks
+Autograder helper Python lib for easy HTML and CSS checks
 
 # Example
 ```python
